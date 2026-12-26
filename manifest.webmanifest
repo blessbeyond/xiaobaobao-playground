@@ -1,0 +1,17 @@
+{
+  "name": "小包包的奇妙乐园",
+  "short_name": "奇妙乐园",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8e9",
+  "theme_color": "#fff4d8",
+  "description": "给小朋友玩的中文启蒙小游戏",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

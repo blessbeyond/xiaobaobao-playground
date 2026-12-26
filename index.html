@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff4d8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<title>小包包的奇妙乐园</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">🌈</span><div><h1>小包包的奇妙乐园</h1><p>玩一玩，发现新朋友！</p></div></div>
+  <button class="sound" id="soundBtn" aria-label="声音开关">🔊</button>
+</header>
+<main>
+  <section id="home" class="screen active">
+    <div class="welcome"><div class="sun">☀️</div><h2>今天想玩什么？</h2><p>选一个喜欢的游戏吧！</p></div>
+    <div class="games">
+      <button class="game-card pink" data-game="animals"><span class="emoji">🐼</span><b>动物朋友</b><small>认识可爱动物</small><span class="go">开始玩 →</span></button>
+      <button class="game-card blue" data-game="shapes"><span class="emoji">🔺</span><b>形状配对</b><small>找到一样的形状</small><span class="go">开始玩 →</span></button>
+      <button class="game-card yellow" data-game="feeding"><span class="emoji">🐰</span><b>喂喂小动物</b><small>把食物送给朋友</small><span class="go">开始玩 →</span></button>
+      <button class="game-card green" data-game="cars"><span class="emoji">🚗</span><b>汽车停车场</b><small>汽车回到同色车位</small><span class="go">开始玩 →</span></button>
+      <button class="game-card purple" data-game="draw"><span class="emoji">🎨</span><b>彩色涂鸦</b><small>画出自己的作品</small><span class="go">开始玩 →</span></button>
+    </div>
+    <p class="tip">👨‍👩‍👧 和爸爸妈妈一起玩，每次玩一小会儿就好。</p>
+  </section>
+
+  <section id="play" class="screen">
+    <div class="play-head"><button class="back" id="backBtn">← 回乐园</button><div id="gameTitle">游戏</div><div class="count" id="count">1 / 5</div></div>
+    <div class="play-card">
+      <h2 id="prompt">来玩游戏吧！</h2>
+      <p id="subprompt">轻轻点一点</p>
+      <div id="stage" class="stage"></div>
+      <div id="feedback" class="feedback" aria-live="polite">你真棒！</div>
+      <button id="nextBtn" class="primary">再来一个 ✨</button>
+    </div>
+  </section>
+</main>
+<footer>💛 慢慢玩，开心最重要</footer>
+<script src="app.js"></script>
+</body>
+</html>
